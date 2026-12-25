@@ -28,6 +28,8 @@ def check_line(text):
     assert "\n" not in text
     assert "crumb tray" in text
     assert "since March" in text
+    # Punchline must land in the back half of the line (judge criterion 4).
+    assert text.index("spring cleaning") > len(text) // 2
     assert text.endswith("spring cleaning.")
     return text
 
